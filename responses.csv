@@ -1,0 +1,201 @@
+respondent_id,q1_satisfaction,q2_recommend,q3_category,q4_delivery_on_time,q5_improve
+R0001,5,10,Clothing,Yes,"Everything is great, just a few more sales would be awesome."
+R0002,4,10,Other,Yes,All good.
+R0003,4,6,Electronics,Yes,"Pretty happy, but a loyalty program for frequent shoppers would be cool."
+R0004,4,7,Home,No,"Shipping took forever, and the returns process needs to be a lot simpler."
+R0005,4,9,Home,Yes,"No complaints, keep it up!"
+R0006,5,9,Electronics,Yes,
+R0007,5,8,Electronics,Yes,"Everything was great, although a faster checkout process would be nice."
+R0008,3,7,Home,Yes,"The items are okay, but the return process is such a pain and the discount policy is confusing."
+R0009,1,0,Home,No,My order arrived late and it was a terrible experience overall.
+R0010,3,3,Electronics,Yes,The packaging was a bit flimsy and the item didn't really look like it did in the pictures.
+R0011,4,8,Clothing,Yes,"Love it, though checking out could definitely be faster."
+R0012,4,7,Clothing,Yes,"It's alright, but I wish the discount policies were a bit clearer."
+R0013,4,10,Electronics,Yes,Loved it.
+R0014,2,1,Clothing,Yes,"I was pretty disappointed. The clothes didn't match the description, and I'm still confused by the discount policy."
+R0015,1,0,Electronics,No,"Beyond frustrated. Shipping was late, nobody helped me when I had questions, and the item description was misleading."
+R0016,4,10,Clothing,Yes,
+R0017,5,10,Home,Yes,All good.
+R0018,4,7,Electronics,Yes,"No complaints here, keep doing what you're doing."
+R0019,4,10,Clothing,Yes,Great service overall.
+R0020,5,10,Home,Yes,Everything was perfect.
+R0021,4,10,Other,Yes,
+R0022,2,3,Electronics,No,"My package was delayed, which was frustrating, and the refund process took way too long."
+R0023,4,9,Home,Yes,"Everything was great, thanks!"
+R0024,4,8,Clothing,Yes,All good.
+R0025,4,7,Clothing,Yes,"Everything was fine, but it would be helpful if the discount policy was a bit clearer."
+R0026,4,7,Electronics,Yes,"Everything's solid, though a few more sales would be nice."
+R0027,4,9,Home,Yes,No complaints here.
+R0028,4,10,Other,Yes,
+R0029,5,8,Electronics,Yes,
+R0030,5,8,Other,Yes,"Great experience, thanks!"
+R0031,5,10,Electronics,Yes,Loved it!
+R0032,5,10,Home,Yes,
+R0033,4,7,Clothing,Yes,Pretty smooth experience overall.
+R0034,5,10,Clothing,Yes,Everything was perfect! A few more deals would just be a nice bonus.
+R0035,3,6,Electronics,Yes,It was just okay. Customer support could be a bit more responsive and clear about discounts.
+R0036,4,9,Clothing,Yes,Everything went well. A wider range of clothes would be a nice addition though.
+R0037,2,0,Electronics,No,"Extremely disappointed. The delivery was super late, the packaging was excessive, and the item quality is not what I expected."
+R0038,5,10,Other,Yes,
+R0039,4,10,Electronics,Yes,Really great service.
+R0040,5,10,Electronics,Yes,Keep up the great work!
+R0041,4,8,Electronics,Yes,
+R0042,3,5,Clothing,Yes,"The clothes are okay, but I wish the material felt a bit more durable and the shipping costs weren't so high."
+R0043,4,6,Home,No,"Shipping was pretty pricey and it ended up arriving late, which was annoying."
+R0044,5,10,Electronics,Yes,"Nothing really, though a slightly faster checkout process would be nice."
+R0045,4,10,Other,Yes,"Everything was great, but maybe streamline the checkout process a bit."
+R0046,1,0,Electronics,No,My experience was poor and getting my refund took way too long.
+R0047,3,2,Other,Yes,"I wasn't really impressed, shipping was expensive and the app was frustrating to use during checkout."
+R0048,2,2,Other,Yes,I'm disappointed with the service; the support team really needs to be faster and more helpful.
+R0049,4,7,Other,Yes,
+R0050,3,6,Home,Yes,
+R0051,5,10,Home,Yes,
+R0052,5,10,Home,Yes,
+R0053,1,0,Home,No,"Not a great experience at all, especially with it being late. The prices could definitely be better."
+R0054,2,0,Electronics,Yes,I'm pretty frustrated. The discount policy is confusing and customer support took way too long to get back to me.
+R0055,3,4,Home,No,It was a shame the delivery was so late.
+R0056,4,8,Home,Yes,"Everything was fine, but it would be great to see some more color options for home items."
+R0057,4,7,Electronics,No,"The product is good, but the prices are a bit steep compared to what else is out there, plus it arrived late."
+R0058,3,5,Clothing,Yes,"It was fine, but your prices are starting to feel a bit high compared to other places."
+R0059,5,9,Electronics,Yes,
+R0060,2,3,Other,Yes,I'm pretty frustrated because customer support was really slow to get back to me.
+R0061,1,1,Clothing,Yes,"Honestly, not a great experience. Your prices seem high compared to others and the refund process took forever."
+R0062,2,0,Electronics,Yes,The product quality just wasn't there this time. Disappointed.
+R0063,4,7,Other,Yes,No real complaints.
+R0064,5,10,Home,Yes,
+R0065,4,10,Home,Yes,"Everything was great, thanks."
+R0066,5,10,Home,Yes,
+R0067,5,6,Home,No,"Experience was fine, but the shipping really took forever."
+R0068,4,10,Clothing,Yes,"Great service, everything went smooth."
+R0069,4,6,Home,Yes,
+R0070,5,10,Home,Yes,
+R0071,4,8,Clothing,Yes,
+R0072,5,10,Electronics,Yes,Everything went really smoothly. Maybe make the checkout a bit faster next time?
+R0073,1,1,Home,Yes,"The shipping cost was way too high, and the item didn't look like the photos online. Very disappointed."
+R0074,5,8,Clothing,Yes,No complaints.
+R0075,4,8,Clothing,Yes,
+R0076,2,4,Electronics,Yes,Super frustrated. Dealing with the returns process was a complete headache.
+R0077,5,9,Clothing,Yes,
+R0078,5,10,Home,Yes,"Loved it, thanks!"
+R0079,5,8,Clothing,Yes,"Always a good experience, but maybe add a loyalty discount for frequent shoppers?"
+R0080,4,9,Clothing,Yes,
+R0081,5,9,Clothing,Yes,
+R0082,2,5,Other,Yes,The website felt a bit clunky and I think there's definitely room to improve the overall checkout process.
+R0083,5,10,Clothing,Yes,Everything went great.
+R0084,5,10,Clothing,Yes,
+R0085,2,1,Electronics,No,Not thrilled at all. Delivery was late and the item didn't even look like the pictures online.
+R0086,4,9,Clothing,Yes,
+R0087,4,10,Home,Yes,
+R0088,2,1,Home,Yes,"Really disappointed with the quality here, it didn't match the description at all."
+R0089,5,9,Electronics,Yes,"Everything was super smooth, thanks."
+R0090,4,10,Electronics,Yes,"Love the service, just wish you had some perks for loyal customers."
+R0091,5,10,Clothing,Yes,Everything is great! Maybe add a few more clothing styles next season.
+R0092,3,6,Clothing,Yes,"It was fine, but a better size guide would stop me from having to return things."
+R0093,3,3,Other,Yes,Shipping was a bit pricey and the site navigation could use some work.
+R0094,5,10,Electronics,Yes,Perfect as always.
+R0095,4,6,Clothing,Yes,
+R0096,5,10,Electronics,Yes,
+R0097,4,10,Electronics,Yes,
+R0098,5,8,Electronics,Yes,"Everything was great, but speeding up the checkout process would be nice."
+R0099,2,0,Electronics,Yes,The quality of the electronics was quite poor for the price.
+R0100,5,10,Other,Yes,Smooth experience as always. A loyalty program for frequent shoppers would be awesome.
+R0101,1,0,Electronics,No,My order showed up way late and customer support was completely useless when I tried to follow up.
+R0102,3,6,Electronics,No,"It was fine, but the box arrived looking pretty beat up."
+R0103,1,0,Clothing,No,"Pretty frustrated because the sizing is totally off. Plus, it showed up way late."
+R0104,3,7,Other,Yes,"It was okay, but I wish customer support was a bit more helpful."
+R0105,3,4,Clothing,Yes,"No big issues, but shipping was pretty pricey."
+R0106,4,7,Other,Yes,Support was really slow to get back to me and I think the shipping fee is a bit high.
+R0107,5,10,Clothing,Yes,
+R0108,4,4,Electronics,Yes,Returns should be a lot easier than they are now.
+R0109,1,0,Clothing,No,"The sizing is super inconsistent, and tracking the package was a nightmare since it arrived late anyway."
+R0110,5,10,Home,Yes,"Everything was perfect, thanks!"
+R0111,4,7,Home,Yes,
+R0112,4,8,Clothing,Yes,"Great service, no complaints."
+R0113,4,8,Clothing,Yes,
+R0114,2,3,Electronics,Yes,"The packaging was really flimsy, so I worry about the electronics getting damaged."
+R0115,1,0,Electronics,Yes,"The build quality on the item was really poor, honestly not worth it."
+R0116,4,8,Electronics,Yes,Everything went pretty well.
+R0117,2,0,Electronics,No,Super frustrated. The tracking was useless and the delivery showed up really late.
+R0118,3,5,Other,Yes,
+R0119,5,10,Home,Yes,Everything was great.
+R0120,4,6,Home,No,"It was alright, but the returns and refund process really needs to be faster."
+R0121,4,9,Clothing,Yes,"Everything was good, just a solid experience."
+R0122,5,10,Home,Yes,
+R0123,5,10,Clothing,Yes,
+R0124,5,10,Electronics,Yes,
+R0125,3,6,Clothing,Yes,It was fine overall.
+R0126,5,10,Clothing,Yes,"Really smooth experience, maybe add some more deals."
+R0127,4,10,Home,Yes,"Honestly, nothing really needs changing."
+R0128,2,4,Electronics,Yes,The electronics didn't quite match the pictures and the shipping cost was way too high.
+R0129,5,8,Electronics,Yes,
+R0130,4,8,Clothing,Yes,
+R0131,3,2,Electronics,Yes,"Prices seem a bit high compared to other places, and the returns process needs to be faster."
+R0132,3,1,Clothing,No,"I was pretty disappointed that my order arrived late, and the refund process was a total drag."
+R0133,5,10,Clothing,Yes,"Love the service, just wish there was a bigger clothing range."
+R0134,3,3,Other,No,The order was late and it was a bit of a hassle.
+R0135,5,9,Electronics,Yes,
+R0136,5,10,Electronics,Yes,
+R0137,3,4,Electronics,No,"Tracking could be way more accurate, especially since my order showed up late."
+R0138,4,7,Home,Yes,Service was great.
+R0139,5,8,Electronics,Yes,
+R0140,4,10,Home,Yes,"Everything was pretty perfect, though I'd love to see more home items."
+R0141,4,6,Home,Yes,"The packaging could be a bit sturdier, and the build quality on the product was just okay."
+R0142,5,8,Other,Yes,Everything was pretty much perfect.
+R0143,4,10,Clothing,Yes,Smooth experience overall. Maybe think about adding a loyalty program for frequent shoppers?
+R0144,4,9,Electronics,Yes,Really loved it.
+R0145,5,9,Clothing,Yes,
+R0146,5,10,Home,Yes,
+R0147,3,4,Electronics,Yes,"It was alright, but the build quality could be better and the refund process was really slow."
+R0148,5,10,Home,Yes,"Everything went great, but a loyalty program for returning customers would be a nice touch."
+R0149,2,0,Electronics,No,"Pretty disappointed. The tracking was basically useless and the item didn't even match the description. Plus, it showed up late."
+R0150,5,10,Electronics,Yes,"Honestly, everything is great."
+R0151,3,0,Clothing,No,"Very disappointed. The refund took forever, and I'd like to see a much clearer discount policy. Also, the delivery was late."
+R0152,5,10,Clothing,Yes,"Loved it, keep up the good work."
+R0153,2,0,Home,No,Not a great experience. Shipping took way longer than expected and the packaging was way too wasteful.
+R0154,3,9,Home,Yes,"Service was good overall, keep it up."
+R0155,1,0,Home,No,"Pretty frustrated. Real-time tracking would be a huge help, and the order arrived late as well."
+R0156,5,8,Home,Yes,
+R0157,3,5,Clothing,Yes,"The site is fine, but maybe make it easier to find sizes."
+R0158,5,10,Electronics,Yes,
+R0159,1,0,Home,No,"Honestly frustrated. The packaging was super wasteful and the discount policy is really confusing. Plus, the delivery was late."
+R0160,4,10,Other,Yes,Great service overall.
+R0161,4,6,Home,Yes,
+R0162,4,7,Electronics,Yes,Everything worked fine.
+R0163,5,7,Electronics,Yes,"Honestly, nothing major."
+R0164,5,9,Electronics,Yes,"Loved it, though I'd love to see a few more color options for the electronics."
+R0165,5,10,Electronics,Yes,
+R0166,3,3,Other,Yes,
+R0167,3,7,Home,Yes,"No real complaints, but it would be nice to have a clearer discount policy."
+R0168,4,10,Home,Yes,Loved it.
+R0169,5,8,Home,Yes,All good.
+R0170,4,10,Home,Yes,
+R0171,3,5,Home,Yes,"It's alright, but the prices are a bit high compared to elsewhere and returns could definitely be faster."
+R0172,4,7,Clothing,Yes,"It was okay, but the shipping cost is pretty steep and waiting for the refund took a while."
+R0173,4,10,Home,Yes,
+R0174,4,7,Home,No,"The delivery was a bit late, but otherwise it was fine."
+R0175,1,0,Other,No,Very frustrated. It was impossible to get in touch with anyone when I had an issue.
+R0176,3,4,Electronics,Yes,"The item quality really didn't match the photos online, which was disappointing."
+R0177,1,0,Electronics,No,Total disaster. My order showed up days after the promised delivery date.
+R0178,5,10,Other,Yes,"Everything was great, keep it up!"
+R0179,2,4,Electronics,No,"Not a great experience. The prices are high, and to make it worse, my order showed up late."
+R0180,5,10,Home,Yes,Pretty much perfect.
+R0181,4,9,Clothing,Yes,"Everything went well, thanks."
+R0182,4,4,Clothing,Yes,
+R0183,1,0,Electronics,No,"The electronics just didn't live up to the pictures online, and it was late too. Really disappointed."
+R0184,5,10,Home,Yes,
+R0185,3,3,Other,Yes,"The search and filter tools are pretty clunky, definitely room for improvement."
+R0186,5,9,Home,Yes,Great experience overall.
+R0187,1,0,Home,No,"My package arrived late with zero updates, which was pretty frustrating."
+R0188,4,10,Home,Yes,
+R0189,3,4,Other,Yes,
+R0190,5,7,Clothing,Yes,Everything was smooth and quick.
+R0191,4,8,Electronics,Yes,"No complaints, it was all good."
+R0192,4,8,Clothing,Yes,Nothing to complain about really.
+R0193,1,0,Electronics,No,"My order arrived late, and the quality of the item isn't great. Not impressed."
+R0194,5,10,Clothing,Yes,Really happy with it. A faster checkout process would be a nice touch though.
+R0195,4,10,Other,Yes,Everything went great.
+R0196,4,8,Home,Yes,"No major issues, but please rethink the packaging—it was pretty flimsy. A clearer discount policy would be helpful too."
+R0197,4,9,Electronics,Yes,
+R0198,5,8,Home,Yes,Everything was perfect.
+R0199,4,10,Electronics,Yes,Nothing comes to mind.
+R0200,3,5,Home,Yes,"The delivery was okay, but it took forever to get my refund processed and the quality wasn't quite what I expected based on the photos."

@@ -1,0 +1,2033 @@
+{
+  "survey": "E-commerce Customer Satisfaction",
+  "n": 200,
+  "questions": [
+    {
+      "id": "q1_satisfaction",
+      "text": "Overall satisfaction?",
+      "type": "rating"
+    },
+    {
+      "id": "q2_recommend",
+      "text": "Likelihood to recommend?",
+      "type": "nps"
+    },
+    {
+      "id": "q3_category",
+      "text": "Category purchased?",
+      "type": "single_choice"
+    },
+    {
+      "id": "q4_delivery_on_time",
+      "text": "Was delivery on time?",
+      "type": "single_choice"
+    },
+    {
+      "id": "q5_improve",
+      "text": "What could we improve?",
+      "type": "open_text"
+    }
+  ],
+  "responses": [
+    {
+      "respondent_id": "R0001",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.89,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything is great, just a few more sales would be awesome."
+    },
+    {
+      "respondent_id": "R0002",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.941,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "All good."
+    },
+    {
+      "respondent_id": "R0003",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.717,
+      "q1_satisfaction": 4,
+      "q2_recommend": 6,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Pretty happy, but a loyalty program for frequent shoppers would be cool."
+    },
+    {
+      "respondent_id": "R0004",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.694,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Shipping took forever, and the returns process needs to be a lot simpler."
+    },
+    {
+      "respondent_id": "R0005",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.859,
+      "q1_satisfaction": 4,
+      "q2_recommend": 9,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "No complaints, keep it up!"
+    },
+    {
+      "respondent_id": "R0006",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.931,
+      "q1_satisfaction": 5,
+      "q2_recommend": 9,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0007",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.897,
+      "q1_satisfaction": 5,
+      "q2_recommend": 8,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was great, although a faster checkout process would be nice."
+    },
+    {
+      "respondent_id": "R0008",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.656,
+      "q1_satisfaction": 3,
+      "q2_recommend": 7,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The items are okay, but the return process is such a pain and the discount policy is confusing."
+    },
+    {
+      "respondent_id": "R0009",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.193,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "My order arrived late and it was a terrible experience overall."
+    },
+    {
+      "respondent_id": "R0010",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.433,
+      "q1_satisfaction": 3,
+      "q2_recommend": 3,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The packaging was a bit flimsy and the item didn't really look like it did in the pictures."
+    },
+    {
+      "respondent_id": "R0011",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.776,
+      "q1_satisfaction": 4,
+      "q2_recommend": 8,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Love it, though checking out could definitely be faster."
+    },
+    {
+      "respondent_id": "R0012",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.609,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "It's alright, but I wish the discount policies were a bit clearer."
+    },
+    {
+      "respondent_id": "R0013",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.888,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Loved it."
+    },
+    {
+      "respondent_id": "R0014",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.255,
+      "q1_satisfaction": 2,
+      "q2_recommend": 1,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "I was pretty disappointed. The clothes didn't match the description, and I'm still confused by the discount policy."
+    },
+    {
+      "respondent_id": "R0015",
+      "_persona": "detractor",
+      "_latent_satisfaction": 0.0,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Beyond frustrated. Shipping was late, nobody helped me when I had questions, and the item description was misleading."
+    },
+    {
+      "respondent_id": "R0016",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.961,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0017",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.894,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "All good."
+    },
+    {
+      "respondent_id": "R0018",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.714,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "No complaints here, keep doing what you're doing."
+    },
+    {
+      "respondent_id": "R0019",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.897,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Great service overall."
+    },
+    {
+      "respondent_id": "R0020",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 1.0,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was perfect."
+    },
+    {
+      "respondent_id": "R0021",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.898,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0022",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.446,
+      "q1_satisfaction": 2,
+      "q2_recommend": 3,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "My package was delayed, which was frustrating, and the refund process took way too long."
+    },
+    {
+      "respondent_id": "R0023",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.817,
+      "q1_satisfaction": 4,
+      "q2_recommend": 9,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was great, thanks!"
+    },
+    {
+      "respondent_id": "R0024",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.851,
+      "q1_satisfaction": 4,
+      "q2_recommend": 8,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "All good."
+    },
+    {
+      "respondent_id": "R0025",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.668,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was fine, but it would be helpful if the discount policy was a bit clearer."
+    },
+    {
+      "respondent_id": "R0026",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.7,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything's solid, though a few more sales would be nice."
+    },
+    {
+      "respondent_id": "R0027",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.767,
+      "q1_satisfaction": 4,
+      "q2_recommend": 9,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "No complaints here."
+    },
+    {
+      "respondent_id": "R0028",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.875,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0029",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.797,
+      "q1_satisfaction": 5,
+      "q2_recommend": 8,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0030",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.766,
+      "q1_satisfaction": 5,
+      "q2_recommend": 8,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Great experience, thanks!"
+    },
+    {
+      "respondent_id": "R0031",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.999,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Loved it!"
+    },
+    {
+      "respondent_id": "R0032",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.981,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0033",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.732,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Pretty smooth experience overall."
+    },
+    {
+      "respondent_id": "R0034",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.96,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was perfect! A few more deals would just be a nice bonus."
+    },
+    {
+      "respondent_id": "R0035",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.565,
+      "q1_satisfaction": 3,
+      "q2_recommend": 6,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "It was just okay. Customer support could be a bit more responsive and clear about discounts."
+    },
+    {
+      "respondent_id": "R0036",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.765,
+      "q1_satisfaction": 4,
+      "q2_recommend": 9,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything went well. A wider range of clothes would be a nice addition though."
+    },
+    {
+      "respondent_id": "R0037",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.177,
+      "q1_satisfaction": 2,
+      "q2_recommend": 0,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Extremely disappointed. The delivery was super late, the packaging was excessive, and the item quality is not what I expected."
+    },
+    {
+      "respondent_id": "R0038",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 1.0,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0039",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.973,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Really great service."
+    },
+    {
+      "respondent_id": "R0040",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.953,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Keep up the great work!"
+    },
+    {
+      "respondent_id": "R0041",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.826,
+      "q1_satisfaction": 4,
+      "q2_recommend": 8,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0042",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.581,
+      "q1_satisfaction": 3,
+      "q2_recommend": 5,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The clothes are okay, but I wish the material felt a bit more durable and the shipping costs weren't so high."
+    },
+    {
+      "respondent_id": "R0043",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.673,
+      "q1_satisfaction": 4,
+      "q2_recommend": 6,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Shipping was pretty pricey and it ended up arriving late, which was annoying."
+    },
+    {
+      "respondent_id": "R0044",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.944,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Nothing really, though a slightly faster checkout process would be nice."
+    },
+    {
+      "respondent_id": "R0045",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.774,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was great, but maybe streamline the checkout process a bit."
+    },
+    {
+      "respondent_id": "R0046",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.153,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "My experience was poor and getting my refund took way too long."
+    },
+    {
+      "respondent_id": "R0047",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.366,
+      "q1_satisfaction": 3,
+      "q2_recommend": 2,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "I wasn't really impressed, shipping was expensive and the app was frustrating to use during checkout."
+    },
+    {
+      "respondent_id": "R0048",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.279,
+      "q1_satisfaction": 2,
+      "q2_recommend": 2,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "I'm disappointed with the service; the support team really needs to be faster and more helpful."
+    },
+    {
+      "respondent_id": "R0049",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.745,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0050",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.628,
+      "q1_satisfaction": 3,
+      "q2_recommend": 6,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0051",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.973,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0052",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.899,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0053",
+      "_persona": "detractor",
+      "_latent_satisfaction": 0.088,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Not a great experience at all, especially with it being late. The prices could definitely be better."
+    },
+    {
+      "respondent_id": "R0054",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.254,
+      "q1_satisfaction": 2,
+      "q2_recommend": 0,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "I'm pretty frustrated. The discount policy is confusing and customer support took way too long to get back to me."
+    },
+    {
+      "respondent_id": "R0055",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.488,
+      "q1_satisfaction": 3,
+      "q2_recommend": 4,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "It was a shame the delivery was so late."
+    },
+    {
+      "respondent_id": "R0056",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.834,
+      "q1_satisfaction": 4,
+      "q2_recommend": 8,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was fine, but it would be great to see some more color options for home items."
+    },
+    {
+      "respondent_id": "R0057",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.754,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "The product is good, but the prices are a bit steep compared to what else is out there, plus it arrived late."
+    },
+    {
+      "respondent_id": "R0058",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.43,
+      "q1_satisfaction": 3,
+      "q2_recommend": 5,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "It was fine, but your prices are starting to feel a bit high compared to other places."
+    },
+    {
+      "respondent_id": "R0059",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.88,
+      "q1_satisfaction": 5,
+      "q2_recommend": 9,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0060",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.239,
+      "q1_satisfaction": 2,
+      "q2_recommend": 3,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "I'm pretty frustrated because customer support was really slow to get back to me."
+    },
+    {
+      "respondent_id": "R0061",
+      "_persona": "detractor",
+      "_latent_satisfaction": 0.152,
+      "q1_satisfaction": 1,
+      "q2_recommend": 1,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Honestly, not a great experience. Your prices seem high compared to others and the refund process took forever."
+    },
+    {
+      "respondent_id": "R0062",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.242,
+      "q1_satisfaction": 2,
+      "q2_recommend": 0,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The product quality just wasn't there this time. Disappointed."
+    },
+    {
+      "respondent_id": "R0063",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.746,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "No real complaints."
+    },
+    {
+      "respondent_id": "R0064",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.92,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0065",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.931,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was great, thanks."
+    },
+    {
+      "respondent_id": "R0066",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 1.0,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0067",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.691,
+      "q1_satisfaction": 5,
+      "q2_recommend": 6,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Experience was fine, but the shipping really took forever."
+    },
+    {
+      "respondent_id": "R0068",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.84,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Great service, everything went smooth."
+    },
+    {
+      "respondent_id": "R0069",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.51,
+      "q1_satisfaction": 4,
+      "q2_recommend": 6,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0070",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.929,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0071",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.735,
+      "q1_satisfaction": 4,
+      "q2_recommend": 8,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0072",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.916,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything went really smoothly. Maybe make the checkout a bit faster next time?"
+    },
+    {
+      "respondent_id": "R0073",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.165,
+      "q1_satisfaction": 1,
+      "q2_recommend": 1,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The shipping cost was way too high, and the item didn't look like the photos online. Very disappointed."
+    },
+    {
+      "respondent_id": "R0074",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.77,
+      "q1_satisfaction": 5,
+      "q2_recommend": 8,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "No complaints."
+    },
+    {
+      "respondent_id": "R0075",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.859,
+      "q1_satisfaction": 4,
+      "q2_recommend": 8,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0076",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.406,
+      "q1_satisfaction": 2,
+      "q2_recommend": 4,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Super frustrated. Dealing with the returns process was a complete headache."
+    },
+    {
+      "respondent_id": "R0077",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.979,
+      "q1_satisfaction": 5,
+      "q2_recommend": 9,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0078",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.731,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Loved it, thanks!"
+    },
+    {
+      "respondent_id": "R0079",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.891,
+      "q1_satisfaction": 5,
+      "q2_recommend": 8,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Always a good experience, but maybe add a loyalty discount for frequent shoppers?"
+    },
+    {
+      "respondent_id": "R0080",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.901,
+      "q1_satisfaction": 4,
+      "q2_recommend": 9,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0081",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.824,
+      "q1_satisfaction": 5,
+      "q2_recommend": 9,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0082",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.51,
+      "q1_satisfaction": 2,
+      "q2_recommend": 5,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The website felt a bit clunky and I think there's definitely room to improve the overall checkout process."
+    },
+    {
+      "respondent_id": "R0083",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.971,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything went great."
+    },
+    {
+      "respondent_id": "R0084",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 1.0,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0085",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.303,
+      "q1_satisfaction": 2,
+      "q2_recommend": 1,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Not thrilled at all. Delivery was late and the item didn't even look like the pictures online."
+    },
+    {
+      "respondent_id": "R0086",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.898,
+      "q1_satisfaction": 4,
+      "q2_recommend": 9,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0087",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.894,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0088",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.071,
+      "q1_satisfaction": 2,
+      "q2_recommend": 1,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Really disappointed with the quality here, it didn't match the description at all."
+    },
+    {
+      "respondent_id": "R0089",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.835,
+      "q1_satisfaction": 5,
+      "q2_recommend": 9,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was super smooth, thanks."
+    },
+    {
+      "respondent_id": "R0090",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 1.0,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Love the service, just wish you had some perks for loyal customers."
+    },
+    {
+      "respondent_id": "R0091",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.905,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything is great! Maybe add a few more clothing styles next season."
+    },
+    {
+      "respondent_id": "R0092",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.61,
+      "q1_satisfaction": 3,
+      "q2_recommend": 6,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "It was fine, but a better size guide would stop me from having to return things."
+    },
+    {
+      "respondent_id": "R0093",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.433,
+      "q1_satisfaction": 3,
+      "q2_recommend": 3,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Shipping was a bit pricey and the site navigation could use some work."
+    },
+    {
+      "respondent_id": "R0094",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.935,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Perfect as always."
+    },
+    {
+      "respondent_id": "R0095",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.658,
+      "q1_satisfaction": 4,
+      "q2_recommend": 6,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0096",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.959,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0097",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.918,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0098",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.892,
+      "q1_satisfaction": 5,
+      "q2_recommend": 8,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was great, but speeding up the checkout process would be nice."
+    },
+    {
+      "respondent_id": "R0099",
+      "_persona": "detractor",
+      "_latent_satisfaction": 0.056,
+      "q1_satisfaction": 2,
+      "q2_recommend": 0,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The quality of the electronics was quite poor for the price."
+    },
+    {
+      "respondent_id": "R0100",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.934,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Smooth experience as always. A loyalty program for frequent shoppers would be awesome."
+    },
+    {
+      "respondent_id": "R0101",
+      "_persona": "detractor",
+      "_latent_satisfaction": 0.0,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "My order showed up way late and customer support was completely useless when I tried to follow up."
+    },
+    {
+      "respondent_id": "R0102",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.603,
+      "q1_satisfaction": 3,
+      "q2_recommend": 6,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "It was fine, but the box arrived looking pretty beat up."
+    },
+    {
+      "respondent_id": "R0103",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.024,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Pretty frustrated because the sizing is totally off. Plus, it showed up way late."
+    },
+    {
+      "respondent_id": "R0104",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.606,
+      "q1_satisfaction": 3,
+      "q2_recommend": 7,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "It was okay, but I wish customer support was a bit more helpful."
+    },
+    {
+      "respondent_id": "R0105",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.498,
+      "q1_satisfaction": 3,
+      "q2_recommend": 4,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "No big issues, but shipping was pretty pricey."
+    },
+    {
+      "respondent_id": "R0106",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.588,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Support was really slow to get back to me and I think the shipping fee is a bit high."
+    },
+    {
+      "respondent_id": "R0107",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.951,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0108",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.613,
+      "q1_satisfaction": 4,
+      "q2_recommend": 4,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Returns should be a lot easier than they are now."
+    },
+    {
+      "respondent_id": "R0109",
+      "_persona": "detractor",
+      "_latent_satisfaction": 0.0,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "The sizing is super inconsistent, and tracking the package was a nightmare since it arrived late anyway."
+    },
+    {
+      "respondent_id": "R0110",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.922,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was perfect, thanks!"
+    },
+    {
+      "respondent_id": "R0111",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.727,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0112",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.909,
+      "q1_satisfaction": 4,
+      "q2_recommend": 8,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Great service, no complaints."
+    },
+    {
+      "respondent_id": "R0113",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.808,
+      "q1_satisfaction": 4,
+      "q2_recommend": 8,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0114",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.446,
+      "q1_satisfaction": 2,
+      "q2_recommend": 3,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The packaging was really flimsy, so I worry about the electronics getting damaged."
+    },
+    {
+      "respondent_id": "R0115",
+      "_persona": "detractor",
+      "_latent_satisfaction": 0.121,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The build quality on the item was really poor, honestly not worth it."
+    },
+    {
+      "respondent_id": "R0116",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.798,
+      "q1_satisfaction": 4,
+      "q2_recommend": 8,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything went pretty well."
+    },
+    {
+      "respondent_id": "R0117",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.124,
+      "q1_satisfaction": 2,
+      "q2_recommend": 0,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Super frustrated. The tracking was useless and the delivery showed up really late."
+    },
+    {
+      "respondent_id": "R0118",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.579,
+      "q1_satisfaction": 3,
+      "q2_recommend": 5,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0119",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.92,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was great."
+    },
+    {
+      "respondent_id": "R0120",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.762,
+      "q1_satisfaction": 4,
+      "q2_recommend": 6,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "It was alright, but the returns and refund process really needs to be faster."
+    },
+    {
+      "respondent_id": "R0121",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.815,
+      "q1_satisfaction": 4,
+      "q2_recommend": 9,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was good, just a solid experience."
+    },
+    {
+      "respondent_id": "R0122",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.897,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0123",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.953,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0124",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 1.0,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0125",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.653,
+      "q1_satisfaction": 3,
+      "q2_recommend": 6,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "It was fine overall."
+    },
+    {
+      "respondent_id": "R0126",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.975,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Really smooth experience, maybe add some more deals."
+    },
+    {
+      "respondent_id": "R0127",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.905,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Honestly, nothing really needs changing."
+    },
+    {
+      "respondent_id": "R0128",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.442,
+      "q1_satisfaction": 2,
+      "q2_recommend": 4,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The electronics didn't quite match the pictures and the shipping cost was way too high."
+    },
+    {
+      "respondent_id": "R0129",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.795,
+      "q1_satisfaction": 5,
+      "q2_recommend": 8,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0130",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.75,
+      "q1_satisfaction": 4,
+      "q2_recommend": 8,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0131",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.338,
+      "q1_satisfaction": 3,
+      "q2_recommend": 2,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Prices seem a bit high compared to other places, and the returns process needs to be faster."
+    },
+    {
+      "respondent_id": "R0132",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.325,
+      "q1_satisfaction": 3,
+      "q2_recommend": 1,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "I was pretty disappointed that my order arrived late, and the refund process was a total drag."
+    },
+    {
+      "respondent_id": "R0133",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.93,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Love the service, just wish there was a bigger clothing range."
+    },
+    {
+      "respondent_id": "R0134",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.554,
+      "q1_satisfaction": 3,
+      "q2_recommend": 3,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "The order was late and it was a bit of a hassle."
+    },
+    {
+      "respondent_id": "R0135",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.904,
+      "q1_satisfaction": 5,
+      "q2_recommend": 9,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0136",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.923,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0137",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.568,
+      "q1_satisfaction": 3,
+      "q2_recommend": 4,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Tracking could be way more accurate, especially since my order showed up late."
+    },
+    {
+      "respondent_id": "R0138",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.773,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Service was great."
+    },
+    {
+      "respondent_id": "R0139",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.91,
+      "q1_satisfaction": 5,
+      "q2_recommend": 8,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0140",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.89,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was pretty perfect, though I'd love to see more home items."
+    },
+    {
+      "respondent_id": "R0141",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.663,
+      "q1_satisfaction": 4,
+      "q2_recommend": 6,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The packaging could be a bit sturdier, and the build quality on the product was just okay."
+    },
+    {
+      "respondent_id": "R0142",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.794,
+      "q1_satisfaction": 5,
+      "q2_recommend": 8,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was pretty much perfect."
+    },
+    {
+      "respondent_id": "R0143",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.943,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Smooth experience overall. Maybe think about adding a loyalty program for frequent shoppers?"
+    },
+    {
+      "respondent_id": "R0144",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.821,
+      "q1_satisfaction": 4,
+      "q2_recommend": 9,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Really loved it."
+    },
+    {
+      "respondent_id": "R0145",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.836,
+      "q1_satisfaction": 5,
+      "q2_recommend": 9,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0146",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.897,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0147",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.46,
+      "q1_satisfaction": 3,
+      "q2_recommend": 4,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "It was alright, but the build quality could be better and the refund process was really slow."
+    },
+    {
+      "respondent_id": "R0148",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 1.0,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything went great, but a loyalty program for returning customers would be a nice touch."
+    },
+    {
+      "respondent_id": "R0149",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.312,
+      "q1_satisfaction": 2,
+      "q2_recommend": 0,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Pretty disappointed. The tracking was basically useless and the item didn't even match the description. Plus, it showed up late."
+    },
+    {
+      "respondent_id": "R0150",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.994,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Honestly, everything is great."
+    },
+    {
+      "respondent_id": "R0151",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.33,
+      "q1_satisfaction": 3,
+      "q2_recommend": 0,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Very disappointed. The refund took forever, and I'd like to see a much clearer discount policy. Also, the delivery was late."
+    },
+    {
+      "respondent_id": "R0152",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.947,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Loved it, keep up the good work."
+    },
+    {
+      "respondent_id": "R0153",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.132,
+      "q1_satisfaction": 2,
+      "q2_recommend": 0,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Not a great experience. Shipping took way longer than expected and the packaging was way too wasteful."
+    },
+    {
+      "respondent_id": "R0154",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.782,
+      "q1_satisfaction": 3,
+      "q2_recommend": 9,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Service was good overall, keep it up."
+    },
+    {
+      "respondent_id": "R0155",
+      "_persona": "detractor",
+      "_latent_satisfaction": 0.0,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Pretty frustrated. Real-time tracking would be a huge help, and the order arrived late as well."
+    },
+    {
+      "respondent_id": "R0156",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.817,
+      "q1_satisfaction": 5,
+      "q2_recommend": 8,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0157",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.555,
+      "q1_satisfaction": 3,
+      "q2_recommend": 5,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The site is fine, but maybe make it easier to find sizes."
+    },
+    {
+      "respondent_id": "R0158",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.859,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0159",
+      "_persona": "detractor",
+      "_latent_satisfaction": 0.0,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Honestly frustrated. The packaging was super wasteful and the discount policy is really confusing. Plus, the delivery was late."
+    },
+    {
+      "respondent_id": "R0160",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.876,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Great service overall."
+    },
+    {
+      "respondent_id": "R0161",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.639,
+      "q1_satisfaction": 4,
+      "q2_recommend": 6,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0162",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.773,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything worked fine."
+    },
+    {
+      "respondent_id": "R0163",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.823,
+      "q1_satisfaction": 5,
+      "q2_recommend": 7,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Honestly, nothing major."
+    },
+    {
+      "respondent_id": "R0164",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.942,
+      "q1_satisfaction": 5,
+      "q2_recommend": 9,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Loved it, though I'd love to see a few more color options for the electronics."
+    },
+    {
+      "respondent_id": "R0165",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.944,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0166",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.467,
+      "q1_satisfaction": 3,
+      "q2_recommend": 3,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0167",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.617,
+      "q1_satisfaction": 3,
+      "q2_recommend": 7,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "No real complaints, but it would be nice to have a clearer discount policy."
+    },
+    {
+      "respondent_id": "R0168",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.896,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Loved it."
+    },
+    {
+      "respondent_id": "R0169",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.864,
+      "q1_satisfaction": 5,
+      "q2_recommend": 8,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "All good."
+    },
+    {
+      "respondent_id": "R0170",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.903,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0171",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.572,
+      "q1_satisfaction": 3,
+      "q2_recommend": 5,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "It's alright, but the prices are a bit high compared to elsewhere and returns could definitely be faster."
+    },
+    {
+      "respondent_id": "R0172",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.676,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "It was okay, but the shipping cost is pretty steep and waiting for the refund took a while."
+    },
+    {
+      "respondent_id": "R0173",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.951,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0174",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.749,
+      "q1_satisfaction": 4,
+      "q2_recommend": 7,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "The delivery was a bit late, but otherwise it was fine."
+    },
+    {
+      "respondent_id": "R0175",
+      "_persona": "detractor",
+      "_latent_satisfaction": 0.0,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Very frustrated. It was impossible to get in touch with anyone when I had an issue."
+    },
+    {
+      "respondent_id": "R0176",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.415,
+      "q1_satisfaction": 3,
+      "q2_recommend": 4,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The item quality really didn't match the photos online, which was disappointing."
+    },
+    {
+      "respondent_id": "R0177",
+      "_persona": "detractor",
+      "_latent_satisfaction": 0.0,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Total disaster. My order showed up days after the promised delivery date."
+    },
+    {
+      "respondent_id": "R0178",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 1.0,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was great, keep it up!"
+    },
+    {
+      "respondent_id": "R0179",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.407,
+      "q1_satisfaction": 2,
+      "q2_recommend": 4,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "Not a great experience. The prices are high, and to make it worse, my order showed up late."
+    },
+    {
+      "respondent_id": "R0180",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.97,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Pretty much perfect."
+    },
+    {
+      "respondent_id": "R0181",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.822,
+      "q1_satisfaction": 4,
+      "q2_recommend": 9,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything went well, thanks."
+    },
+    {
+      "respondent_id": "R0182",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.533,
+      "q1_satisfaction": 4,
+      "q2_recommend": 4,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0183",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.196,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "The electronics just didn't live up to the pictures online, and it was late too. Really disappointed."
+    },
+    {
+      "respondent_id": "R0184",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.971,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0185",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.335,
+      "q1_satisfaction": 3,
+      "q2_recommend": 3,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The search and filter tools are pretty clunky, definitely room for improvement."
+    },
+    {
+      "respondent_id": "R0186",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.924,
+      "q1_satisfaction": 5,
+      "q2_recommend": 9,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Great experience overall."
+    },
+    {
+      "respondent_id": "R0187",
+      "_persona": "frustrated_shopper",
+      "_latent_satisfaction": 0.31,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "My package arrived late with zero updates, which was pretty frustrating."
+    },
+    {
+      "respondent_id": "R0188",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.916,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0189",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.518,
+      "q1_satisfaction": 3,
+      "q2_recommend": 4,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0190",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.875,
+      "q1_satisfaction": 5,
+      "q2_recommend": 7,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was smooth and quick."
+    },
+    {
+      "respondent_id": "R0191",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.818,
+      "q1_satisfaction": 4,
+      "q2_recommend": 8,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "No complaints, it was all good."
+    },
+    {
+      "respondent_id": "R0192",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.784,
+      "q1_satisfaction": 4,
+      "q2_recommend": 8,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Nothing to complain about really."
+    },
+    {
+      "respondent_id": "R0193",
+      "_persona": "detractor",
+      "_latent_satisfaction": 0.0,
+      "q1_satisfaction": 1,
+      "q2_recommend": 0,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "No",
+      "q5_improve": "My order arrived late, and the quality of the item isn't great. Not impressed."
+    },
+    {
+      "respondent_id": "R0194",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.975,
+      "q1_satisfaction": 5,
+      "q2_recommend": 10,
+      "q3_category": "Clothing",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Really happy with it. A faster checkout process would be a nice touch though."
+    },
+    {
+      "respondent_id": "R0195",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.935,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Other",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything went great."
+    },
+    {
+      "respondent_id": "R0196",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.659,
+      "q1_satisfaction": 4,
+      "q2_recommend": 8,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "No major issues, but please rethink the packaging—it was pretty flimsy. A clearer discount policy would be helpful too."
+    },
+    {
+      "respondent_id": "R0197",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.887,
+      "q1_satisfaction": 4,
+      "q2_recommend": 9,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": ""
+    },
+    {
+      "respondent_id": "R0198",
+      "_persona": "satisfied_regular",
+      "_latent_satisfaction": 0.716,
+      "q1_satisfaction": 5,
+      "q2_recommend": 8,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Everything was perfect."
+    },
+    {
+      "respondent_id": "R0199",
+      "_persona": "delighted_loyalist",
+      "_latent_satisfaction": 0.941,
+      "q1_satisfaction": 4,
+      "q2_recommend": 10,
+      "q3_category": "Electronics",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "Nothing comes to mind."
+    },
+    {
+      "respondent_id": "R0200",
+      "_persona": "neutral_pragmatist",
+      "_latent_satisfaction": 0.642,
+      "q1_satisfaction": 3,
+      "q2_recommend": 5,
+      "q3_category": "Home",
+      "q4_delivery_on_time": "Yes",
+      "q5_improve": "The delivery was okay, but it took forever to get my refund processed and the quality wasn't quite what I expected based on the photos."
+    }
+  ]
+}
